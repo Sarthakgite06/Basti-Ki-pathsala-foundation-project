@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basti Ki Pathshala Foundation- Making a Difference</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Basti Ki Pathshala Foundation</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-section="volunteer">Volunteer</a></li>
+                <li><a href="#" class="nav-link" data-section="about">About Us</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1>Making Basti Ki Pathshala a Reality</h1>
+                <p>Join us in our mission to create positive change in communities worldwide. Together, we can build a better tomorrow for everyone.</p>
+                <a href="#" class="cta-button" data-section="volunteer">Become a Volunteer</a>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Community Development</h3>
+                    <p>Empowering local communities through sustainable development programs and educational initiatives.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Healthcare Access</h3>
+                    <p>Providing essential healthcare services and medical support to underserved populations.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📚</div>
+                    <h3>Education for All</h3>
+                    <p>Creating educational opportunities and supporting literacy programs for children and adults.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volunteer Form Section -->
+        <section id="volunteer" class="section">
+            <div class="form-container">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #333;">Join Our Volunteer Community</h2>
+                <p style="text-align: center; margin-bottom: 3rem; color: #666;">Ready to make a difference? Fill out the form below and we'll get in touch with volunteer opportunities that match your interests and skills.</p>
+                
+                <form id="volunteerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <select id="age" name="age">
+                                <option value="">Select Age Range</option>
+                                <option value="16-25">16-25</option>
+                                <option value="26-35">26-35</option>
+                                <option value="36-50">36-50</option>
+                                <option value="51+">51+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="availability">Availability</label>
+                            <select id="availability" name="availability">
+                                <option value="">Select Availability</option>
+                                <option value="weekends">Weekends Only</option>
+                                <option value="weekdays">Weekdays</option>
+                                <option value="flexible">Flexible</option>
+                                <option value="specific">Specific Days</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interests">Areas of Interest</label>
+                        <select id="interests" name="interests" multiple style="height: auto;">
+                            <option value="education">Education & Teaching</option>
+                            <option value="healthcare">Healthcare & Medical</option>
+                            <option value="environment">Environmental Conservation</option>
+                            <option value="community">Community Development</option>
+                            <option value="fundraising">Fundraising & Events</option>
+                            <option value="admin">Administrative Support</option>
+                            <option value="technology">Technology & Digital</option>
+                        </select>
+                        <small style="color: #666; font-size: 0.9rem;">Hold Ctrl/Cmd to select multiple options</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Previous Volunteer Experience</label>
+                        <textarea id="experience" name="experience" placeholder="Tell us about any previous volunteer work or relevant experience..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to volunteer with us?</label>
+                        <textarea id="motivation" name="motivation" placeholder="Share what motivates you to volunteer and how you'd like to contribute..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter for updates and volunteer opportunities</label>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the terms and conditions and privacy policy *</label>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <button type="submit" class="cta-button">Submit Application</button>
+                    </div>
+
+                    <div id="successMessage" class="success-message">
+                        🎉 Thank you for your application! We'll review your information and get back to you within 3-5 business days with next steps.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <div class="about-content">
+                <div class="about-image">
+                    🤝
+                </div>
+                <div class="about-text">
+                    <h2>About Basti Ki Pathshala Foundation</h2>
+                    <p>Founded in 2015, Basti Ki Pathshala Foundation Foundation has been at the forefront of community-driven change, working tirelessly to address social challenges and create lasting impact in communities worldwide.</p>
+                    <p>Our mission is simple yet powerful: to empower individuals and communities through education, healthcare access, and sustainable development programs. We believe that every person deserves the opportunity to thrive and reach their full potential.</p>
+                    <p>With the support of our dedicated volunteers, generous donors, and community partners, we've been able to expand our reach and deepen our impact year after year.</p>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number">50,000+</span>
+                    <span class="stat-label">Lives Impacted</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2,500+</span>
+                    <span class="stat-label">Active Volunteers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">150+</span>
+                    <span class="stat-label">Community Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Countries Served</span>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; text-align: center;">
+                <h3 style="margin-bottom: 2rem; color: #333;">Our Core Values</h3>
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">🌟</div>
+                        <h3>Integrity</h3>
+                        <p>We operate with transparency, accountability, and ethical practices in everything we do.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Collaboration</h3>
+                        <p>We believe in the power of working together to achieve greater impact than we could alone.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">💡</div>
+                        <h3>Innovation</h3>
+                        <p>We embrace creative solutions and adapt to meet the evolving needs of our communities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Navigation functionality
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('.section');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinksContainer = document.getElementById('navLinks');
+        const volunteerForm = document.getElementById('volunteerForm');
+        const successMessage = document.getElementById('successMessage');
+
+        // Function to show a specific section
+        function showSection(sectionId) {
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            document.getElementById(sectionId).classList.add('active');
+            document.querySelector(`[data-section="${sectionId}"]`).classList.add('active');
+            
+            // Close mobile menu if open
+            navLinksContainer.classList.remove('active');
+            
+            // Scroll to top smoothly
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Navigation event listeners
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const sectionId = link.getAttribute('data-section');
+                showSection(sectionId);
+            });
+        });
+
+        // CTA button functionality
+        document.querySelector('.cta-button[data-section="volunteer"]').addEventListener('click', (e) => {
+            e.preventDefault();
+            showSection('volunteer');
+        });
+
+        // Mobile menu toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinksContainer.classList.toggle('active');
+        });
+
+        // Form submission
+        volunteerForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Simple form validation
+            const requiredFields = volunteerForm.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
+                    field.style.borderColor = '#e74c3c';
+                    field.focus();
+                } else {
+                    field.style.borderColor = 'rgba(102, 126, 234, 0.2)';
+                }
+            });
+            
+            if (isValid) {
+                // Show success message
+                successMessage.style.display = 'block';
+                
+                // Reset form
+                volunteerForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.style.display = 'none';
+                }, 5000);
+                
+                // Scroll to success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        // Add smooth scrolling effect for header on scroll
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Add some interactive animations
+        const features = document.querySelectorAll('.feature');
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = Math.random() * 0.5 + 's';
+                    entry.target.style.animation = 'fadeIn 0.6s ease-in-out forwards';
+                }
+            });
+        }, observerOptions);
+
+        features.forEach(feature => {
+            observer.observe(feature);
+        });
+
+        // Form field focus animations
+        const inputs = document.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.style.transform = 'scale(1.02)';
+            });
+            
+            input.addEventListener('blur', () => {
+                input.parentElement.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
